@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pdf
+data/
+*.zip
+*_backup*
